@@ -6,7 +6,7 @@ Aulas de Introdução à Programação na Web turma LEIC32D no inverno de 2025/2
 * [Avaliação](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Evaluation)
 * [Bibliografia](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Bibliography)
 * [Trabalho 1](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31D/wiki/IPW_IP-2526-1-A1)
-* [Trabalho 2](https://github.com/isel-leic-ipw/2526i-IPW-LEIC32D/wiki/Trabalho-2)
+* [Trabalho 2](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31D/wiki/IPW_IP-2526-1-A2)
 * [Trabalho 3]()
 
 #### Comunicação
