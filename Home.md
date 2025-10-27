@@ -10,7 +10,7 @@ Aulas de Introdução à Programação na Web turma LEIC32D no inverno de 2025/2
 * [Trabalho 3]()
 
 #### Comunicação
-* [Slack Invite Link](https://join.slack.com/t/isel-leic-ipw-2526-1/shared_invite/zt-3d3bwb84h-v3QngBEdrv3ScCXJdxzIaw)
+* [Slack Invite Link](https://join.slack.com/t/isel-leic-ipw-2526-1/shared_invite/zt-3gsw4hjb6-d7yuii4uz3txyhWOZu_XAg)
 * [Moodle@ISEL PI-Geral]()
 * [Moodle@ISEL PI-LEIC32D]()
 
