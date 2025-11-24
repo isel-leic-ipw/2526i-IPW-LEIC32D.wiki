@@ -442,21 +442,18 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - tasks-data-mem.js
 - Implementação em memória - tasks-data-mem.js
 
-
 # Aula prática (27-10-2025)
 
 # Continuação da implementação da Web API( 29-10-2025)
   - Introdução de utilizadores
   - Token Authentication
 
-<!--- # Continuação da implementação da Web API (3-11-2025)
+# Continuação da implementação da Web API (3-11-2025)
   - Tratamento de erros
-  - Testes Unitários 
+   
+#  Aula prática para o trabalho (5-11-2025)
 
-# Continuação da implementação da Web API (5-11-2025)
-  - Injeção de dependências
-
-# Linguagem HTML
+# Linguagem HTML (10-11-2025)
 
 - _Hypertext Markup Language (HTML)_
   - Define a estrutura e significado (semântica) dos documentos
@@ -472,9 +469,17 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
   - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
 
-# Aula prática
 
-# Handlebars
+
+# Tasks (12-11-2025)
+
+    - Implementação do módulo tasks-web-ui.js, ainda sem usar handlebars
+
+# Aula prática (17-11-2025)
+
+# Aula prática (19-11-2025)
+
+# Handlebars e Forms HTML(24-11-2025)
 
 - npm install hbs
 - Handlebars templates
@@ -487,24 +492,18 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Implementação do módulo tasks-web-ui.js
 
-**Recursos**
-
-[Handlebars](https://github.com/pillarjs/hbs)
-
-# Continuação da aula anterior
-
 - HTML Forms
  - Content-Type: application/x-www-form-urlencoded
  - `express.urlencoded` middleware 
  - Post/Redirect/Get - ver tasks-web-ui.js
- - Testes de integração
-   - supertest - npm install supertest --save-dev
-   - tasks-api.test.js
- - Aula Prática
 
-# Aula prática
+ # Tasks - ElasticSearch (24-11-2025)
 
-# Cascading Style Sheets
+- Revisão ElasticSearch
+- tasks-api.test.js
+
+
+# Cascading Style Sheets (26-11-2025)
 
 - `express.static` - serve conteúdos estático
 - _Cascading Style Sheets (CSS)_
@@ -530,22 +529,15 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 
-# Express Middlewares
+<!---
 
-- _Middlewares_
-    - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
-    - função com o descritor `(req, resp, next) => void`
-    - Podem realizar as seguintes tarefas:
-      - Executar código
-      - Alterar os objetos `Request` e `Response`
-      - Terminar o pedido (enviando a resposta)
-      - Invocar o _middleware_ seguinte
+- Testes de integração
+   - supertest - npm install supertest --save-dev
+   - tasks-api.test.js
 
-# Aula Prática
 
-# Aula Prática
 
-# Cookies e Estado de sessão
+# Cookies e Estado de sessão (3-12-2025)
 
 - _Cookies_
    - Request header `Cookie`
@@ -558,7 +550,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
    - Exemplo de utilização com o cesto de compras
 
 
-# Módulo Passport
+# Módulo Passport (8-12-2025)
 
 - Passport middlewares
    - `passport.initialize()`
@@ -570,9 +562,8 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Exemplo de uso do passport
 
-# Aula prática
 
-# JavaScript no browser. Document Object Model
+# JavaScript no browser. Document Object Model (15-12-2025)
 
 - Document Object Model (DOM)
   - Define a estrutura lógica, forma de acesso e manipulação de documentos.
@@ -615,11 +606,10 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [Introduction](https://devdocs.io/dom/document_object_model/introduction)
 - [DOM Events](https://devdocs.io/dom/document_object_model/events)
 
-# Aula prática
+
+
+# Aula prática (17-12-2025)
 
 --->
 
 
-
-
-  
