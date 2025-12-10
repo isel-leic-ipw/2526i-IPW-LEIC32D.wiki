@@ -529,13 +529,6 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 
-<!---
-
-- Testes de integração
-   - supertest - npm install supertest --save-dev
-   - tasks-api.test.js
-
-
 
 # Cookies e Estado de sessão (3-12-2025)
 
@@ -550,7 +543,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
    - Exemplo de utilização com o cesto de compras
 
 
-# Módulo Passport (8-12-2025)
+# Módulo Passport (3-12-2025)
 
 - Passport middlewares
    - `passport.initialize()`
@@ -563,7 +556,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Exemplo de uso do passport
 
 
-# JavaScript no browser. Document Object Model (15-12-2025)
+# JavaScript no browser. Document Object Model (10-12-2025)
 
 - Document Object Model (DOM)
   - Define a estrutura lógica, forma de acesso e manipulação de documentos.
@@ -597,19 +590,21 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
     });
   ```
 
-- Exemplos na aplicação de tarefas
-  - Remoção duma tarefa 
-  - Alterar uma tarefa
-
 **Recursos**
 
 - [Introduction](https://devdocs.io/dom/document_object_model/introduction)
 - [DOM Events](https://devdocs.io/dom/document_object_model/events)
 
 
+# JavaScript no browser e Handlebars Layout(15-12-2025)
+
+- Exemplos na aplicação de tarefas
+  - Remoção duma tarefa 
+  - Alterar uma tarefa
+
+- Testes de integração
+   - supertest - npm install supertest --save-dev
+   - tasks-api.test.js
 
 # Aula prática (17-12-2025)
-
---->
-
 
