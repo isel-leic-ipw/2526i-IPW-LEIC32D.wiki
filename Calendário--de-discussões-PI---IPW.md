@@ -24,7 +24,7 @@
 
 - 10:00-11:00 - Disponível
 - 11:00-12:00 - Disponível
-- 12:00-13:00 - Disponível
+- 12:00-13:00 - LEIRT-G10 - 51792, 51815, 51785
 - 13:00-14:00 - Disponível
 
 # Quinta-feira, 2026-01-05
