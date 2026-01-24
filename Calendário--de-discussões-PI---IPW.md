@@ -19,7 +19,7 @@
 
 - 8:00-9:00 - Disponível
 - 9:00-10:00 - Disponível
-- 10:00-11:00 - Disponível
+- 10:00-11:00 - LEIRT-G05 - 50411, 50857, 50859
 - 11:00-12:00 - Disponível
 
 # Quarta-feira, 2026-01-04
