@@ -9,7 +9,7 @@
 # Quarta-feira, 2026-01-28
 
 - 10:00-11:00 - Disponível
-- 11:00-12:00 - Disponível
+- 11:00-12:00 - LEIRT-G03 - 51483
 - 12:00-13:00 - Disponível
 - 13:00-14:00 - Disponível
 
