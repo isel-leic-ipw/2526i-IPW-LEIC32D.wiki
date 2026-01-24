@@ -32,7 +32,7 @@
 - 8:00-9:00 - Disponível
 - 9:00-10:00 - Disponível
 - 10:00-11:00 - Disponível
-- 11:00-12:00 - Grupo ...
+- 11:00-12:00 - Grupo 6
 - 12:00-13:00 - Disponível
 
 
