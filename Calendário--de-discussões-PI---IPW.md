@@ -1,3 +1,5 @@
+## Apenas para alunos de LEIRT e LEIC32D
+
 # Terça-feira, 2026-01-27
 
 - 7:00-8:00 - LEIC-G00 - 11111, 22222, 33333 (Exemplo)
