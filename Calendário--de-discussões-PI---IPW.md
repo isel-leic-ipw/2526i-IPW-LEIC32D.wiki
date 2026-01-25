@@ -13,7 +13,7 @@
 - 8:00-9:00 - Disponível
 - 9:00-10:00 - Disponível
 - 10:00-11:00 - Disponível
-- 11:00-12:00 - Disponível
+- 11:00-12:00 - LEIC-G05 - 53059, 52551
 
 
 # Terça-feira, 2026-01-03
