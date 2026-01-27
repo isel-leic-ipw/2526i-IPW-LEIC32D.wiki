@@ -1,9 +1,11 @@
+# Todas as discussões serão presenciais no LH4, vai ser necessário o Microsoft teams instalado nos vossos portáteis. 
+
 ## Apenas para alunos de LEIRT e LEIC32D
+
 
 # Quarta-feira, 2026-01-28
 
 - 7:00-8:00 - LEIC-G00 - 11111, 22222, 33333 (Exemplo)
-- 10:00-11:00 - LEIC-G15 - 52820
 - 11:00-12:00 - LEIRT-G03 - 51483, 51523, 51518
 - 12:00-13:00 - LEIRT-G11 - 50873, 52056
 - 13:00-14:00 - LEIC-G12 - 49504, 52893
@@ -14,7 +16,7 @@
 - 9:00-10:00 - LEIRT-G02 - 51474, 51701, 51702
 - 10:00-11:00 - LEIRT-G15 - 50866,50872
 - 11:00-12:00 - LEIC-G05 - 53059, 52551
-
+- 12:00-13:00 - LEIC-G15 - 52820
 
 # Terça-feira, 2026-02-03
 
