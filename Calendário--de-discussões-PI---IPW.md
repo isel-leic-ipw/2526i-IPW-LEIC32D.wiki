@@ -56,4 +56,5 @@
 - 11:30 - 12:30 - LEIC-G04 - 51526, 51861, 51750
 - 12:30 - 13:30 - LEIC-G11 
 
+https://teams.microsoft.com/meet/3608307067461?p=gbbRNinZIiPonFTRLc
 
