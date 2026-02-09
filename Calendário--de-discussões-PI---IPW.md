@@ -54,7 +54,6 @@
 - 10:00 - 11:00 - LEIC-G10 - 52759,A49516
 - 11:00 - 11:30 - LEIRT-G5 - 50857
 - 11:30 - 12:30 - LEIC-G04 - 51526, 51861, 51750
-- 12:30 - 13:30 - LEIC-G11 
 
 https://teams.microsoft.com/meet/3608307067461?p=gbbRNinZIiPonFTRLc
 
